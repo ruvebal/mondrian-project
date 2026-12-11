@@ -17,6 +17,7 @@
     "lint": "node -e \"console.log('web: lint deferred')\""
   },
   "dependencies": {
+    "@astrojs/markdown-satteri": "^0.5.0",
     "@astrojs/svelte": "^9.1.1",
     "@mondrian/editor": "workspace:*",
     "@mondrian/mark-canvas": "workspace:*",
@@ -25,6 +26,8 @@
     "@mondrian/tokens": "workspace:*",
     "astro": "^7.4.2",
     "gsap": "3.13.0",
+    "satteri-citation": "^0.1.1",
+    "satteri-slug": "^0.3.1",
     "svelte": "^5.57.3",
     "yaml": "^2.9.1"
   },
