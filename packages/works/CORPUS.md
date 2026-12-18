@@ -6,6 +6,7 @@
 | Slug | Title | Year | Aspect | Method | Review | Rights | Owner | PR |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | kunsthaus-1930-rbby | Composition with Red, Blue and Yellow | 1930 | square | hand | proposal | EU PD / study-after | instructor | M8 |
+| cleveland-1927-ryb | Composition with Red, Yellow, and Blue | 1927 | square | assisted preliminary pixel measurement | proposal — human review pending | CMA CC0; D-32 clearance pending | galarp2005 | [#57](https://github.com/ruvebal/mondrian-project/pull/57) |
 | *(ref-2)* | TBD | — | vertical | — | — | — | instructor | M8 |
 | *(ref-3)* | TBD | — | horizontal | — | — | — | instructor | M8 |
 | *(seat 1..7)* | TBD | — | — | each student | — | — | — | — |
