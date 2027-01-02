@@ -1,6 +1,6 @@
 # Measurement — `cleveland-1927-ryb`
 
-**Status: preliminary proposal, not accepted.** U6-T6 / M8, Seat 6. The assistant prepared this pixel-based draft; Gala has not yet performed the required independent human measurements or accepted the AI suggestions. Do not merge before those checks, rights clearance and cross-lane review.
+**Status: preliminary proposal, not accepted.** U6-T6 / M8, Seat 6. The assistant prepared this pixel-based draft; Gala has not yet performed the required independent human measurements or accepted the AI suggestions. Instructor confirmed CC0 / D-32 clearance for this work on 2027-01-02. Do not treat the proposal as accepted before Gala's checks and cross-lane review.
 
 | Field | Value |
 | --- | --- |
@@ -64,7 +64,7 @@ Reject copying the existing reference work or inserting guessed fractions from a
 
 ## Rights
 
-Museum catalogue [1967.215](https://www.clevelandart.org/art/1967.215) explicitly permits copying, modifying and distributing this work without permission. The [CMA API](https://openaccess-api.clevelandart.org/api/artworks/1967.215) returned `share_license_status: CC0`. EU row follows the project's recorded public-domain term for Mondrian (d. 1944). The US row records the official CMA reuse declaration and requests the instructor's per-work US clearance under D-32 before publication. No source pixels or reproduction photographs in git; credit is study after the named work. The draft must not be merged until the instructor confirms publication clearance, or it must stay outside the published corpus.
+Museum catalogue [1967.215](https://www.clevelandart.org/art/1967.215) explicitly permits copying, modifying and distributing this work without permission. The [CMA API](https://openaccess-api.clevelandart.org/api/artworks/1967.215) returned `share_license_status: CC0`. EU row follows the project's recorded public-domain term for Mondrian (d. 1944). On 2027-01-02 the instructor confirmed CC0 / D-32 clearance for this work, citing that catalogue and the Open Access CC0 mark already recorded. This note records that instructor confirmation only; it is not a new legal determination beyond CC0 verified for this work. EU public domain is not worldwide, and other works stay unresolved until cleared. No source pixels or reproduction photographs in git; credit is study after the named work. `provenance.review.status` remains `proposal`; Gala human review is still pending.
 
 ## Assistant-run validation
 
