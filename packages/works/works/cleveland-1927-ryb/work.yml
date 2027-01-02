@@ -54,9 +54,9 @@ provenance:
     status: proposal
 rights:
   eu: "EU public domain per project reference (Mondrian died 1944); CMA Open Access CC0."
-  us: "CMA object explicitly offered for unrestricted reuse; API CC0. Per-work D-32 clearance to be confirmed by instructor before merge."
-  checked_by: "Assistant: museum catalogue and Open Access API; instructor confirmation pending"
-  date: "2026-12-18"
+  us: "Instructor confirmed CC0 / D-32 clearance on 2027-01-02. Catalogue https://www.clevelandart.org/art/1967.215; Open Access CC0 mark already recorded. EU public domain is not worldwide; other works stay unresolved until cleared."
+  checked_by: "Instructor: CC0 verified on 2027-01-02"
+  date: "2027-01-02"
   credit: "Study after Piet Mondrian, Composition with Red, Yellow, and Blue, 1927 (Cleveland Museum of Art, 1967.215)"
 uncertainty:
   method: "Manually selected RGB transects; median of 21-pixel bands; mean RGB < 75; median band edges; approximate square crop."
